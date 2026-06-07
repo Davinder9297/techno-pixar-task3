@@ -18,8 +18,12 @@ export const MOCK_VEHICLES: Vehicle[] = [
     engineSize: '2.8L',
     power: '150 kW',
     images: [
-      'https://placehold.co/800x600/2563eb/white?text=Toyota+Landcruiser',
-      'https://placehold.co/800x600/1e3a8a/white?text=Toyota+Landcruiser+Interior',
+'https://trucksales.pxcrush.net/trucksales/cars/dealer/binmg5bro1iv4j8b48kzp1lqt.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195',
+"https://trucksales.pxcrush.net/trucksales/cars/dealer/88k95xzxs2jnols37gmbrb8tu.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+"https://trucksales.pxcrush.net/trucksales/cars/dealer/10yhu9dgzt1unh67kr0qw0iaz.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+"https://trucksales.pxcrush.net/trucksales/cars/dealer/4lubnive8g81iqjtohmufh5ql.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195"
+
+
     ],
     description: '2021 Toyota Prado GXL Automatic has just been traded. Great Service History, Bluetooth...',
     features: ['4x4', 'Bluetooth', 'Cruise Control', 'Reverse Camera'],
@@ -51,7 +55,10 @@ export const MOCK_VEHICLES: Vehicle[] = [
     engineSize: '7.8L',
     power: '260 kW',
     images: [
-      'https://placehold.co/800x600/2563eb/white?text=Isuzu+F+Series',
+     "https://trucksales.pxcrush.net/trucksales/cars/dealer/cecs5fwnwyo9p70xcewc21t2r.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+      "https://trucksales.pxcrush.net/trucksales/cars/dealer/1ok3z5966fnj0fpuy4cti0ukh.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+      "https://trucksales.pxcrush.net/trucksales/cars/dealer/e58vxxb84yqfg68y3akxo7izc.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+      "https://trucksales.pxcrush.net/trucksales/cars/dealer/3u1yerfp8oup5sk91tgeibcx6.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195"
     ],
     description: 'Brand new 2025 Isuzu F Series. Ready for immediate delivery. High performance truck...',
     features: ['Heavy Duty', 'Air Suspension', 'Large Cabin', 'Safety Pack'],
@@ -83,7 +90,11 @@ export const MOCK_VEHICLES: Vehicle[] = [
     engineSize: '15L',
     power: '450 kW',
     images: [
-      'https://placehold.co/800x600/1e3a8a/white?text=Kenworth+T610',
+      "https://trucksales.pxcrush.net/trucksales/car/dealer/c03wqa7rq0qiv6zgev5n59m78.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+      "https://trucksales.pxcrush.net/trucksales/car/dealer/f1c2e2b9c0851ef021fc2552654cb190.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+      "https://trucksales.pxcrush.net/trucksales/car/dealer/bp2vkfykdljmgqgcpzc15bkk4.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+      "https://trucksales.pxcrush.net/trucksales/cars/dealer/6fwn99xr15osmidngzk7a3wpf.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195"
+
     ],
     description: 'Well maintained Kenworth T610. Full service history. Cummins X15 engine.',
     features: ['Sleeper Cab', 'Dual Fuel Tanks', 'Bull Bar', 'UHF Radio'],
@@ -114,7 +125,10 @@ export const MOCK_VEHICLES: Vehicle[] = [
     engineSize: '4.0L',
     power: '110 kW',
     images: [
-      'https://placehold.co/800x600/3b82f6/white?text=Hino+300+Series',
+ "https://trucksales.pxcrush.net/trucksales/car/cil/5qig9s1bblgo8waw3mvdns7ja.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+ "https://trucksales.pxcrush.net/trucksales/car/cil/ctpj9m3nu21d6oxeqeiwc9vek.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+ "https://trucksales.pxcrush.net/trucksales/car/cil/6nlecwhwna9vtn8gr5qgw41pq.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195",
+ "https://trucksales.pxcrush.net/trucksales/car/cil/xuqu4nox1mjhivvknalh0rho4.jpg?pxc_method=fit&pxc_bgtype=self&pxc_size=1795%2c1195"
     ],
     description: 'Perfect delivery truck. Low kms, still under warranty. Car license compatible.',
     features: ['Reverse Camera', 'Lane Departure Warning', 'Pre-collision System'],

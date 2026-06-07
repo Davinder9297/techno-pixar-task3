@@ -14,11 +14,13 @@ import {
   Heart
 } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
+import Lightbox from '../components/Lightbox';
 
 const DetailPage = () => {
   const { id } = useParams<{ id: string }>();
   const vehicles = useAppSelector((state) => state.listings.vehicles);
   const [activeTab, setActiveTab] = useState<'overview' | 'features' | 'specs'>('overview');
+  const [lightbox, setLightbox] = useState<{ open: boolean; index: number }>({ open: false, index: 0 });
   
   const vehicle = useMemo(() => 
     vehicles.find(v => v.id === id), 
@@ -35,6 +37,15 @@ const DetailPage = () => {
 
   return (
     <div className="flex flex-col gap-6 md:gap-8">
+      {/* Lightbox */}
+      {lightbox.open && (
+        <Lightbox 
+          images={vehicle.images} 
+          initialIndex={lightbox.index} 
+          onClose={() => setLightbox({ open: false, index: 0 })} 
+        />
+      )}
+
       {/* Breadcrumbs & Actions */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <Link to="/" className="flex items-center gap-1 text-sm font-bold text-blue-600 hover:underline">
@@ -64,15 +75,24 @@ const DetailPage = () => {
 
           {/* Image Gallery (Responsive) */}
           <div className="grid grid-cols-4 grid-rows-2 gap-2 aspect-[4/3] md:aspect-[16/9]">
-            <div className="col-span-4 md:col-span-3 row-span-1 md:row-span-2 rounded-xl overflow-hidden shadow-sm">
-              <img src={vehicle.images[0]} alt={vehicle.title} className="w-full h-full object-cover" />
+            <div 
+              className="col-span-4 md:col-span-3 row-span-1 md:row-span-2 rounded-xl overflow-hidden shadow-sm cursor-pointer group"
+              onClick={() => setLightbox({ open: true, index: 0 })}
+            >
+              <img src={vehicle.images[0]} alt={vehicle.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
             </div>
-            <div className="hidden md:block col-span-1 row-span-1 rounded-xl overflow-hidden shadow-sm">
-              <img src={vehicle.images[1] || vehicle.images[0]} alt={vehicle.title} className="w-full h-full object-cover" />
+            <div 
+              className="hidden md:block col-span-1 row-span-1 rounded-xl overflow-hidden shadow-sm cursor-pointer group"
+              onClick={() => setLightbox({ open: true, index: 1 })}
+            >
+              <img src={vehicle.images[1] || vehicle.images[0]} alt={vehicle.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
             </div>
-            <div className="hidden md:block col-span-1 row-span-1 rounded-xl overflow-hidden relative shadow-sm">
-              <img src={vehicle.images[1] || vehicle.images[0]} alt={vehicle.title} className="w-full h-full object-cover blur-[1px]" />
-              <div className="absolute inset-0 flex items-center justify-center bg-black/40 text-white font-black text-lg">
+            <div 
+              className="hidden md:block col-span-1 row-span-1 rounded-xl overflow-hidden relative shadow-sm cursor-pointer group"
+              onClick={() => setLightbox({ open: true, index: Math.min(2, vehicle.images.length - 1) })}
+            >
+              <img src={vehicle.images[2] || vehicle.images[0]} alt={vehicle.title} className="w-full h-full object-cover blur-[1px] group-hover:scale-110 transition-transform duration-500" />
+              <div className="absolute inset-0 flex items-center justify-center bg-black/40 text-white font-black text-lg group-hover:bg-black/20 transition-colors">
                 +{vehicle.images.length}
               </div>
             </div>

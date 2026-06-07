@@ -72,7 +72,8 @@ function applyFiltersAndSort(state: ListingsState) {
   let result = state.vehicles.filter((vehicle) => {
     const matchesSearch = vehicle.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
                          vehicle.make.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                         vehicle.model.toLowerCase().includes(searchQuery.toLowerCase());
+                         vehicle.model.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                         vehicle.category.toLowerCase().includes(searchQuery.toLowerCase());
     
     const matchesCategory = category.length === 0 || category.includes(vehicle.category);
     const matchesPrice = vehicle.price >= priceRange[0] && vehicle.price <= priceRange[1];
