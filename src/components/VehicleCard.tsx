@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect, memo } from 'react';
 import { Link } from 'react-router-dom';
 import { Heart, MapPin, Calendar, Gauge, ChevronLeft, ChevronRight } from 'lucide-react';
 import type { Vehicle } from '../types/vehicle';
@@ -7,7 +7,7 @@ interface VehicleCardProps {
   vehicle: Vehicle;
 }
 
-const VehicleCard = React.memo(({ vehicle }: VehicleCardProps) => {
+const VehicleCard = memo(({ vehicle }: VehicleCardProps) => {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
 

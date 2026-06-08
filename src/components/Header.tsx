@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import { Truck, Search, User, Menu } from 'lucide-react';
-import React from 'react';
+import { memo } from 'react';
 
-const Header = React.memo(() => {
+const Header = memo(() => {
   return (
     <header className="bg-white border-b border-gray-200 sticky top-0 z-50">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">

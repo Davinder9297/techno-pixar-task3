@@ -1,6 +1,6 @@
-import React, { useState, useCallback } from 'react';
+import { useState, useCallback, memo } from 'react';
 
-const ContactForm = React.memo(() => {
+const ContactForm = memo(() => {
   const [formData, setFormData] = useState({
     message: '',
     fullName: '',

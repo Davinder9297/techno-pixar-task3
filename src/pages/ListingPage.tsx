@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useAppDispatch, useAppSelector } from '../hooks/redux';
 import { setSortBy } from '../store/listingsSlice';
 import type { SortOption } from '../store/listingsSlice';

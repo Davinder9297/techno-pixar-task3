@@ -1,9 +1,9 @@
-import React, { useState, useCallback } from 'react';
+import { useState, useCallback, memo } from 'react';
 import { Search, X } from 'lucide-react';
 import { useAppDispatch, useAppSelector } from '../hooks/redux';
 import { setSearchQuery } from '../store/listingsSlice';
 
-const SearchBar = React.memo(() => {
+const SearchBar = memo(() => {
   const dispatch = useAppDispatch();
   const currentQuery = useAppSelector((state) => state.listings.filters.searchQuery);
   const [localQuery, setLocalQuery] = useState(currentQuery);

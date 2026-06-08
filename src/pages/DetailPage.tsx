@@ -1,8 +1,7 @@
-import React, { useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import type { ReactNode } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useAppSelector } from '../hooks/redux';
-import type { Vehicle } from '../types/vehicle';
 import { 
   ChevronLeft, 
   MapPin, 

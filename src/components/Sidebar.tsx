@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState, memo } from 'react';
 import type { ReactNode } from 'react';
 import { useAppDispatch, useAppSelector } from '../hooks/redux';
 import { 
@@ -9,7 +9,7 @@ import {
 } from '../store/listingsSlice';
 import { ChevronDown, ChevronUp, Filter } from 'lucide-react';
 
-const Sidebar = React.memo(() => {
+const Sidebar = memo(() => {
   const dispatch = useAppDispatch();
   const filters = useAppSelector((state) => state.listings.filters);
 
